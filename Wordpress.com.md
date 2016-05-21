@@ -1,3 +1,6 @@
+# Objectif
+Découvrir le CMS wordpress.
+
 # Wordpress.com
 
 [Qu'est ce que Wordpress ?](https://www.anthedesign.fr/creation-de-sites-internet/wordpress-cms/)
