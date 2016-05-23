@@ -8,7 +8,7 @@ Découvrir le CMS wordpress.
 ## Activité 
 Vous allez créer un carnet de bord en ligne.
 
-Créez un site en utilisant [wordpress.com](https://wordpress.com/)
+Créez un site wordpress en ligne en utilisant [wordpress.com](https://wordpress.com/)
 
 Installez le thème Circa et insérez le contenu de votre tableau de bord.
 
